@@ -3,7 +3,7 @@
 Static site. No build step, no dependencies.
 
 ## Files
-- `index.html` — the whole site (hero + Working Papers + Publications + Teaching)
+- `index.html` — the whole site (hero + Working papers + Publications + Teaching)
 - `style.css` — styles
 - `assets/favicon.svg` — tab icon ("JJ"; green is hard-coded, update if `--accent` changes)
 - `assets/JaehuiJUNG_CV.pdf` — CV
@@ -13,7 +13,7 @@ Static site. No build step, no dependencies.
 - Optional: add an `og:image` (~1200×630) for richer link previews.
 
 ## Design
-Helvetica family throughout — `"Helvetica Neue", Helvetica, Arial, sans-serif`
+Arial throughout — `Arial, "Helvetica Neue", Helvetica, sans-serif`
 (`--font-display` and `--font-serif` both point to this stack; kept as two
 variables so a future heading/body split is a one-line change). OS fonts
 only, no web font to load. Plain white background. Section headings, the
@@ -21,12 +21,12 @@ short accent `.tick` marks, and the full-width `.divider` rules between
 sections all share one colour (`--accent`, muted sage green) — that's the
 only colour accent on the page besides black/grey text and hover states.
 
-- Top banner: brand (left) → top of page; `Working Papers` → `#working-papers`;
+- Top banner: brand (left) → top of page; `Working papers` → `#working-papers`;
   `Publications` → `#publications`; `Teaching` → `#teaching`; `CV` → the PDF,
   opens in a new tab.
 - Hero: name, a `.tick`, the intro paragraph, then `Email →` / `CV (PDF) →`
   links (`.hero-links`). No separate contact block in the footer by design.
-- Working Papers and Publications are each their own `<section>`: a bare
+- Working papers and Publications are each their own `<section>`: a bare
   `.section-title` + `.tick`, then `.pub-list` directly under it — no
   `.subsection` wrapper, since each only holds one list, and no index number.
 - Teaching still uses `.subsection` for its "Teaching Assistant" label, since
@@ -47,7 +47,7 @@ only colour accent on the page besides black/grey text and hover states.
 ## Edit
 Content is populated from the CV; update as needed:
 - Intro: name, lead paragraph, Email/CV links — `index.html` `<header class="hero">`
-- Working Papers / Publications / Teaching entries — `index.html`
+- Working papers / Publications / Teaching entries — `index.html`
 - `--accent` colour, `--bg`, `--maxw` width, `--fs-*` sizes — top of `style.css`
 - Replace `assets/JaehuiJUNG_CV.pdf` when the CV changes (keep the filename,
   or update the href in `index.html`)
