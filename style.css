@@ -107,9 +107,11 @@ a.ext::after {
   font-size: 0.85em;
 }
 
-@media (max-width: 480px) {
-  .topbar-inner { padding: 16px 20px; }
-  .topbar nav { gap: 18px; }
+.topbar nav a { white-space: nowrap; }
+
+@media (max-width: 560px) {
+  .topbar-inner { padding: 14px 20px; flex-wrap: wrap; gap: 8px 16px; }
+  .topbar nav { gap: 20px; font-size: 15px; }
 }
 
 /* ---------- Layout ---------- */
@@ -205,7 +207,9 @@ h1 .name-ko {
 
 @media (max-width: 560px) {
   header.hero { padding: 48px 0 40px; flex-direction: column-reverse; align-items: flex-start; gap: 28px; }
+  .hero-text { flex: 0 1 auto; width: 100%; }
   .hero-photo { width: 120px; margin: 0; }
+  h1 { font-size: 30px; letter-spacing: 0.1em; }
 }
 
 /* ---------- Sections ---------- */
